@@ -30,7 +30,7 @@ class AvailabilityScheduleSeeder extends Seeder
                         'doctor_id' => $doctor->id,
                         'day' => $day,
                         'start_time' => $time,
-                        'status' => (rand(1, 10) > 8) ? 'Occupied' : 'Free',
+                        'status' => (rand(1, 10) > 8) ? 'inactive' : 'active',
                     ]);
                 }
             }

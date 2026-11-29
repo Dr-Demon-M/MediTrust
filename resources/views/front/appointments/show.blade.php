@@ -29,7 +29,7 @@
                                     <h5 class="section-label">Doctor Information</h5>
                                     <div class="d-flex align-items-center mt-3">
                                         <div class="doctor-photo-frame">
-                                            <img src="{{ asset('storage/' . $appointment->doctor->photo) }}" alt="Doctor">
+                                            <img src="{{ $appointment->doctor->image_url }}" alt="Doctor">
                                         </div>
                                         <div class="ms-3">
                                             <h4 class="mb-0">Dr. {{ $appointment->doctor->name }}</h4>

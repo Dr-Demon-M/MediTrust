@@ -115,7 +115,6 @@ class SpecialtySeeder extends Seeder
                     'image' => $item['image'],
                     'procedures_count' => $item['procedures_count'],
                     'description' => $item['description'],
-                    'features' => $item['features'],
                 ]
             );
         }

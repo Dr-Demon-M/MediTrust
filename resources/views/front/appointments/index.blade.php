@@ -23,7 +23,7 @@
                                     <div class="d-flex align-items-center mb-3">
                                         <div class="doctor-avatar me-3">
                                             @if ($appointment->doctor->photo)
-                                                <img src="{{ asset('storage/' . $appointment->doctor->photo) }}"
+                                                <img src="{{ $appointment->doctor->image_url }}"
                                                     class="rounded-circle img-fluid shadow-sm" alt="Doctor">
                                             @else
                                                 <div class="avatar-placeholder rounded-circle"><i

@@ -33,6 +33,9 @@ class Doctor extends Model
         if (Str::startsWith($this->photo, ['https://', 'http://'])) {
             return $this->photo;
         }
+        if (!\Illuminate\Support\Facades\Storage::disk('public')->exists($this->photo)) {
+            return asset('images/doctors/default-doctor.png');
+        }
         return asset('storage/' . $this->photo);
     }
 

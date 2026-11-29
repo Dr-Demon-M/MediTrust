@@ -67,6 +67,7 @@ php artisan key:generate
 
 # 5. Run migrations and seeders (specialties, doctors, services, availability, demo tasks)
 php artisan migrate --seed
+php artisan storage:link   # exposes uploaded doctor photos
 
 # 6. Install and build frontend assets
 npm install

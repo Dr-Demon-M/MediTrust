@@ -13,6 +13,6 @@ Route::middleware('auth:patient')->group(function () {
 });
 
 require __DIR__ . '/auth.php';
-require __DIR__ . '/FrontAuth.php';
+require __DIR__ . '/frontAuth.php';
 require __DIR__ . '/Dashboard.php';
 require __DIR__ . '/Front.php';

@@ -4,8 +4,10 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class specialtyfeature extends Model
+class SpecialtyFeature extends Model
 {
+    protected $table = 'specialtyfeatures';
+
     protected $fillable = [
         'specialty_id',
         'title',
