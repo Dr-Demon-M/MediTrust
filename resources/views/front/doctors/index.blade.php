@@ -35,7 +35,7 @@
                         <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                             <div class="doctor-card">
                                 <div class="doctor-image">
-                                    <img src="{{ asset('storage/' . $doctor->photo) }}" alt="Dr. Jennifer Martinez"
+                                    <img src="{{ $doctor->image_url }}" alt="{{ $doctor->name }}"
                                         class="img-fluid">
                                     <div class="doctor-overlay">
                                         <div class="doctor-social">
