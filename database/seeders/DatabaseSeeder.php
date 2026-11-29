@@ -18,5 +18,13 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->count(10)->create();
+
+        $this->call([
+            SpecialtySeeder::class,
+            SpecialtyFeatureSeeder::class,
+            DoctorSeeder::class,
+            ServiceSeeder::class,
+            AvailabilityScheduleSeeder::class,
+        ]);
     }
 }
